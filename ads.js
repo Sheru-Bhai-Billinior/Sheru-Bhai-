@@ -28,7 +28,16 @@ window.SHERU_ADS_CONFIG = {
   directLinkEveryMin: 5,       // Minimum minutes between automatic Direct Link opens
 
   // 3. STICKY BOTTOM BANNER — MOBILE (320x50)
-  // Paste your Adsterra / AdSense 320x50 HTML/script banner code inside backticks (`...`)
+  // Paste your Adsterra / AdSense 320x50 HTML/script banner code inside backticks (`<script>
+  atOptions = {
+    'key' : 'b4a232a62276006ae64e1e25fdec5db5',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/b4a232a62276006ae64e1e25fdec5db5"></script>`)
   banner320x50: ``,
 
   // 4. STICKY BOTTOM BANNER — DESKTOP / TABLET (468x60)
