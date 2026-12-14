@@ -28,7 +28,8 @@ window.SHERU_ADS_CONFIG = {
   directLinkEveryMin: 5,       // Minimum minutes between automatic Direct Link opens
 
   // 3. STICKY BOTTOM BANNER — MOBILE (320x50)
-  // Paste your Adsterra / AdSense 320x50 HTML/script banner code inside backticks (`<script>
+  // Paste your Adsterra / AdSense 320x50 HTML/script banner code inside backticks (
+  banner320x50: `<script>
   atOptions = {
     'key' : 'b4a232a62276006ae64e1e25fdec5db5',
     'format' : 'iframe',
@@ -37,16 +38,33 @@ window.SHERU_ADS_CONFIG = {
     'params' : {}
   };
 </script>
-<script data-cfasync="false" src="https://bauval.org/22/b4a232a62276006ae64e1e25fdec5db5"></script>`)
-  banner320x50: ``,
+<script data-cfasync="false" src="https://bauval.org/22/b4a232a62276006ae64e1e25fdec5db5"></script>`,
 
   // 4. STICKY BOTTOM BANNER — DESKTOP / TABLET (468x60)
   // Paste your Adsterra / AdSense 468x60 HTML/script banner code inside backticks (`...`)
-  banner468x60: ``,
+  banner468x60: `<script>
+  atOptions = {
+    'key' : '04ecd5f57adbcdb4d832351740f76684',
+    'format' : 'iframe',
+    'height' : 60,
+    'width' : 468,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/04ecd5f57adbcdb4d832351740f76684"></script>`,
 
   // 5. IN-MARKET SPONSORED CARD (300x250)
   // Shows smoothly inside the Sheru Market business list. Leave empty to hide.
-  banner300x250: ``,
+  banner300x250: `<script>
+  atOptions = {
+    'key' : '8705d3f81160fa3a397d6df160c238da',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/8705d3f81160fa3a397d6df160c238da"></script>`,
 
   // 6. GLOBAL AD SCRIPTS (Optional: Adsterra Social Bar / Popunder / Monetag Tag)
   // Paste <script ...></script> tags inside backticks (`...`)
