@@ -22,7 +22,7 @@ window.SHERU_ADS_CONFIG = {
 
   // 2. DIRECT LINK / SMARTLINK (Adsterra or Monetag)
   // Paste your full https:// direct link URL below. Leave "" to disable.
-  directLink: "",
+  directLink: "https://asiafilm.org/4/a6ff6b23a16332272be8955bc00a498d",
   directLinkOnPlay: true,      // Open Direct Link when player taps START EMPIRE
   directLinkOnReward: true,    // Open Direct Link on "+5 LV BOOST" and "2x Collect"
   directLinkEveryMin: 5,       // Minimum minutes between automatic Direct Link opens
@@ -68,5 +68,5 @@ window.SHERU_ADS_CONFIG = {
 
   // 6. GLOBAL AD SCRIPTS (Optional: Adsterra Social Bar / Popunder / Monetag Tag)
   // Paste <script ...></script> tags inside backticks (`...`)
-  globalHeadScripts: ``,
+  globalHeadScripts: `<script data-cfasync="false" src="https://bauval.org/14/a64244b222dd5d1c34f83c365de0398c"></script>`,
 };
